@@ -1,0 +1,26 @@
+{"app": "chatgpt", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 1316, "mentions_7d": 346}}}
+{"app": "claude", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 7173, "mentions_7d": 1830}}}
+{"app": "gemini", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 1510, "mentions_7d": 325}}}
+{"app": "perplexity", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 208, "mentions_7d": 15}}}
+{"app": "copilot", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 3, "mentions_7d": 1}}}
+{"app": "grok", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 111, "mentions_7d": 25}}}
+{"app": "notebooklm", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 3, "mentions_7d": 0}}}
+{"app": "ai-studio", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 12, "mentions_7d": 4}}}
+{"app": "hugging-chat", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 0, "mentions_7d": 0}}}
+{"app": "le-chat", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 3, "mentions_7d": 0}}}
+{"app": "deepseek", "date": "2026-12-12", "sources": {"github": {"archived": false, "commits_30d": 0, "forks": 16735, "open_issues": 369, "pushed_at": "2025-08-28T03:24:37Z", "stars": 105021}, "hn": {"mentions_30d": 953, "mentions_7d": 300}}}
+{"app": "meta-ai", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 4, "mentions_7d": 2}}}
+{"app": "poe", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 0, "mentions_7d": 0}}}
+{"app": "kimi", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 10, "mentions_7d": 2}}}
+{"app": "qwen-chat", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 0, "mentions_7d": 0}}}
+{"app": "character-ai", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 9, "mentions_7d": 2}}}
+{"app": "phind", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 0, "mentions_7d": 0}}}
+{"app": "you-com", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 0, "mentions_7d": 0}}}
+{"app": "ideogram", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 6, "mentions_7d": 0}}}
+{"app": "bing-image-creator", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 0, "mentions_7d": 0}}}
+{"app": "suno", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 50, "mentions_7d": 10}}}
+{"app": "grammarly", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 9, "mentions_7d": 5}}}
+{"app": "quillbot", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 0, "mentions_7d": 0}}}
+{"app": "elicit", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 35, "mentions_7d": 6}}}
+{"app": "elevenlabs", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 35, "mentions_7d": 15}}}
+{"app": "deepl", "date": "2026-12-12", "sources": {"hn": {"mentions_30d": 4, "mentions_7d": 0}}}
